@@ -52,7 +52,9 @@ Example:
 - Midterm weight: 40%  
 - Final weight: 60%  
 - Midterm score: 70  
-- Final score: 85  
+- Final score: 85
+
+inal_grade = (70 × 0.40) + (85 × 0.60) = 79
 
 ##  GUI Features
 
